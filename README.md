@@ -108,6 +108,7 @@ Note: Update the file names according to the files uploaded to your repository.
 5. Analyze sales trends and product category performance.
 
 📷 Dashboard Preview
+<img width="977" height="548" alt="image" src="https://github.com/user-attachments/assets/d3da6f90-8a3a-408a-a30c-990605a46694" />
 
 
 📌 Conclusion
